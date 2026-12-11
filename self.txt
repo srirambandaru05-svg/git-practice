@@ -1,0 +1,7 @@
+My First Git Repository
+
+Name: Sriam Bandaru
+Learning: Git and GitHub
+Git Version: 2.53.0
+
+This is my first file uploaded using Git.
